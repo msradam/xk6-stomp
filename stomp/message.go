@@ -7,8 +7,8 @@ import (
 	"github.com/go-stomp/stomp/v3"
 	"github.com/grafana/sobek"
 	"github.com/tidwall/gjson"
-	"go.k6.io/k6/js/common"
-	"go.k6.io/k6/js/modules"
+	"go.k6.io/k6/v2/js/common"
+	"go.k6.io/k6/v2/js/modules"
 )
 
 // Message is a decorator to add string and json methods
